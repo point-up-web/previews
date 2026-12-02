@@ -12,6 +12,8 @@ ErrorDocument 404 /404.html
   RewriteRule ^ https://blanche26.ru%{REQUEST_URI} [L,R=301]
 
   # Страница врача переехала: nartkova → nartokova
+  # Фамилия врача исправлена: elchepakova → elcheparova
+  RewriteRule ^specialisty/elchepakova-marianna-arsenovna/?$ /specialisty/elcheparova-marianna-arsenovna/ [L,R=301]
   RewriteRule ^specialisty/nartkova-amina-sultanovna/?$ /specialisty/nartokova-amina-sultanovna/ [L,R=301]
 
   # Редирект на https и без www — раскомментировать после выпуска SSL
